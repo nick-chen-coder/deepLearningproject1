@@ -1,5 +1,6 @@
 idx.pickle
 requirements_and_report/
 best_models/**/*.pickle
+dataset/MNIST/*.gz
 __pycache__/
 *.pyc
