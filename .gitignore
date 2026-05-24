@@ -1,0 +1,5 @@
+idx.pickle
+requirements_and_report/
+best_models/**/*.pickle
+__pycache__/
+*.pyc
